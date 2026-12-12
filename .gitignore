@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+reports/
+.env
+.DS_Store
+playwright-report/
+test-results/
